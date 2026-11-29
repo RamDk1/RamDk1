@@ -14,4 +14,4 @@ Python, PyTorch, Java, C, pandas, scikit-learn, Git, Linux
 - [Mars Terrain Classifier](https://github.com/RamDk1/mars_terrain_classifier): ResNet18 trained on NASA HiRISE images to classify 8 Martian surface features (0.78 balanced accuracy on test)
 
 ##  Contact
-[LinkedIn](https://www.linkedin.com/in/ramses-rodriguez-barroso/)
+[LinkedIn: Ramses Rodriguez](https://www.linkedin.com/in/ramses-rodriguez-barroso/)
