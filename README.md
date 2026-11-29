@@ -8,7 +8,7 @@ M.S. student in Artificial Intelligence Engineering at Arizona State University.
 - Learning ROS 2, simulation, and C++ for robotics
   
 ## Technologies
-- **Languages:** Python, Java, C, SQL, JavaScript
+- **Languages:** Python, Java, C
 - **ML / Data:** PyTorch, torchvision, pandas, scikit-learn, matplotlib
 - **Tools:** Git, Linux, Kaggle, Google Colab
 
