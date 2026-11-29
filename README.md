@@ -1,24 +1,17 @@
 # Hi, I'm Ramses 
 
-Currently pursuing my Master of Science in AI (Software Engineering) at Arizona State University (ASU)
-
 ##  About Me
-- Learning AI/ML
-- Working with Python, Java, and C
-- Exploring different areas of Machine Learning to find my focus
+M.S. student in Artificial Intelligence Engineering at Arizona State University. I am interested in computer vision and autonomy for space exploration, and my goal is to pursue a PhD in robotics.
 
 ##  Current Focus
-- Preparing for MSAI coursework
-- Still exploring which area of ML excites me most — computer vision, NLP, reinforcement learning, or something else
-
+- Deep learning for planetary science
+- Learning ROS 2, simulation, and C++ for robotics
+  
 ## Technologies
-- Python
-- Java
-- C
-
+Python, PyTorch, Java, C, pandas, scikit-learn, Git, Linux
 
 ## Projects
-
+- [Mars Terrain Classifier](https://github.com/RamDk1/mars_terrain_classifier): ResNet18 trained on NASA HiRISE images to classify 8 Martian surface features (0.78 balanced accuracy on test)
 
 ##  Contact
-- LinkedIn: [Ramses Rodriguez Barroso](https://www.linkedin.com/in/ramses-rodriguez-barroso/)
+[LinkedIn](https://www.linkedin.com/in/ramses-rodriguez-barroso/)
